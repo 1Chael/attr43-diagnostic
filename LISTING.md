@@ -7,7 +7,7 @@ Environment: Server
 Minecraft / loader / version / release type: Minecraft 26.2; Fabric Loader >=0.19.5; Java >=25; version 1.0.0; release type unreviewed
 Dependencies: Required: Fabric Loader >=0.19.5, Fabric API, Minecraft ~26.2, Java >=25. Optional: none.
 License: MIT
-Source URL / issue URL: Pending private GitHub repository creation; no issue tracker yet.
+Source URL / issue URL: https://github.com/1Chael/attr43-diagnostic (private during review); no issue tracker yet.
 Changelog: 1.0.0 logs built-in attribute registry IDs and names after server startup.
 Modrinth disclosures: Derivative content: no. AI content: almost all code was AI-written; user supplied goal/design direction, AI (Claude orchestrator and local subagents) executed code changes; listing text AI-assisted. Status: LIKELY REJECTED because the user reports the project is almost entirely AI-written.
 Icon/gallery: User supplies a 400x400 icon and real screenshots if desired; no AI images.
